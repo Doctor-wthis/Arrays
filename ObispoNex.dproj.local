@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2025/10/18 18:49:30.000.312,=C:\Users\Blanca Hoyos\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/10/18 19:09:37.000.017,C:\Users\Blanca Hoyos\Documents\Embarcadero\Studio\Projects\Unit1.dfm=C:\Users\Blanca Hoyos\Documents\Embarcadero\Studio\Projects\Vector Nex\ObispoForm.dfm</Transaction>
+    <Transaction>2025/10/18 19:09:37.000.017,C:\Users\Blanca Hoyos\Documents\Embarcadero\Studio\Projects\Unit1.pas=C:\Users\Blanca Hoyos\Documents\Embarcadero\Studio\Projects\Vector Nex\ObispoForm.pas</Transaction>
+    <Transaction>2025/10/18 19:09:49.000.290,C:\Users\Blanca Hoyos\Documents\Embarcadero\Studio\Projects\Project1.dproj=C:\Users\Blanca Hoyos\Documents\Embarcadero\Studio\Projects\Vector Nex\ObispoNex.dproj</Transaction>
+    <Transaction>2025/10/18 19:34:36.000.802,=C:\Users\Blanca Hoyos\Documents\Embarcadero\Studio\Projects\Vector Nex\Unit1.pas</Transaction>
+    <Transaction>2025/10/18 19:35:01.000.219,C:\Users\Blanca Hoyos\Documents\Embarcadero\Studio\Projects\Vector Nex\Unit1.pas=C:\Users\Blanca Hoyos\Documents\Embarcadero\Studio\Projects\Vector Nex\ObispoVector.pas</Transaction>
+  </Transactions>
+</BorlandProject>

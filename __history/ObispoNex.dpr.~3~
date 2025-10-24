@@ -1,0 +1,14 @@
+program ObispoNex;
+
+uses
+  Vcl.Forms,
+  ObispoForm in 'ObispoForm.pas' {Obispo};
+
+{$R *.res}
+
+begin
+  Application.Initialize;
+  Application.MainFormOnTaskbar := True;
+  Application.CreateForm(TObispo, Obispo);
+  Application.Run;
+end.
